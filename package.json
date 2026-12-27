@@ -1,0 +1,14 @@
+{
+  "name": "iso-to-zip",
+  "version": "1.0.0",
+  "description": "Streaming ISO to ZIP64 web converter supporting ISO 9660, Joliet, Rock Ridge, and UDF images up to 100 GB",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server/server.mjs",
+    "dev": "node --watch src/server/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
